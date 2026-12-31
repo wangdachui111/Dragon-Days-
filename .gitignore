@@ -1,0 +1,8 @@
+Star.ini
+*.bak
+*.pdb
+*.log
+.vs/
+check/
+Thumbs.db
+Desktop.ini

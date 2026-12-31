@@ -4,17 +4,19 @@
 
 把龙娘拖到窗口上沿，她会趴下来望着你。想让她休息一会儿，就把她抱回紫藤树下的秋千。
 
-**[下载 Windows 免安装版 2.4（5.9 MB）](https://github.com/wangdachui111/Dragon-Days-/raw/refs/heads/main/downloads/DragonDays-2.4-Win64.zip)**
+**[下载 Windows 免安装版 2.7（10.0 MiB）](https://github.com/wangdachui111/Dragon-Days-/raw/refs/heads/main/downloads/DragonDays-2.7-Win64.zip)**
 
 Windows 10 / 11 x64 · .NET Framework 4.8 · 中文界面
 
 ## 第一次使用
 
-1. 下载并完整解压 [DragonDays-2.4-Win64.zip](downloads/DragonDays-2.4-Win64.zip) 到可写的文件夹。
-2. 保留同目录的 `Star.png` 和 `Moon.png`，双击 `DragonDays.exe`。
+1. 下载并完整解压 [DragonDays-2.7-Win64.zip](downloads/DragonDays-2.7-Win64.zip) 到可写的文件夹。
+2. 保留同目录的 `Star.png`、`MoonTea.png` 和 `Moon.png`，双击 `DragonDays.exe`。
 3. 右键龙娘可以调大小、切换置顶或暂停小动作。找不到她时，点一下系统托盘里的龙娘图标。
 
 这是未签名的个人作品，无需管理员权限。桌宠可以独立运行，壁纸、输入法皮肤和额度栏均可按需使用。
+
+**从旧版升级**　先右键退出旧版，再将新包完整解压到原目录并覆盖同名文件。压缩包不含 `Star.ini`，已有偏好会保留。直接下载上方的免安装包即可，无需解压密码。
 
 ## 和龙娘玩
 
@@ -24,13 +26,23 @@ Windows 10 / 11 x64 · .NET Framework 4.8 · 中文界面
 
 <br clear="all">
 
+## 紫藤茶亭
+
+![龙娘坐在紫凳上，捧起茶杯吹凉，闭眼喝茶](images/tea.gif)
+
+1. 右键龙娘，选择「换上月下云城壁纸」，保持「壁纸随桌面图标切换」勾选。
+2. 选择「暂时隐藏桌面图标」，左侧就会出现茶亭。显示图标时，这里会留出摆放快捷方式的空间。
+3. 把龙娘拖到茶桌右边的紫凳上松手，或右键选「去亭子里喝茶」。她会吹凉茶水，闭眼喝一口。轻点她能再喝一口，静止模式会暂停动作。
+
+拖走龙娘或恢复显示桌面图标，她就会离座。茶亭互动仅在隐藏图标并使用茶亭壁纸时生效。
+
 ## 其他搭配
 
 | 组件 | 使用方法 |
 | --- | --- |
-| 月下紫藤壁纸 | 右键龙娘选择「换上月下紫藤壁纸」，推荐在 Windows 个性化中选择「填充」。 |
+| 月下云城壁纸 | 右键龙娘选择「换上月下云城壁纸」，推荐在 Windows 个性化中选择「填充」。 |
 | 龙娘·相依 | 已安装 Windows 版搜狗拼音时，双击 `龙娘·相依.ssf` 导入皮肤。 |
-| Codex 额度栏 | 默认关闭。登录兼容的 Windows 商店版 Codex 后，右键开启额度查询。桌面、秋千、窗边分别记忆开关。 |
+| Codex 额度栏 | 默认关闭。登录兼容的 Windows 商店版 Codex 后，右键开启额度查询。桌面、秋千、茶亭和窗边分别记忆开关。 |
 
 额度栏通过本机 Codex 组件联网查询当前账户的剩余额度，不发起模型对话。未登录、组件不兼容或额度不可用时保持隐藏。退出登录后将在下次查询时隐藏。桌宠不保存账号凭据或额度。
 
@@ -38,10 +50,13 @@ Windows 10 / 11 x64 · .NET Framework 4.8 · 中文界面
 
 右键选择「退出星栖」，再删除解压目录即可。个人偏好保存在目录中的 `Star.ini`。壁纸和输入法皮肤会保留，可分别在 Windows 个性化和搜狗皮肤管理中换回。
 
-## 文件校验
+## 源码与校验
 
-[SHA-256 校验文件](downloads/SHA256SUMS.txt)
+[下载 2.7 源码](https://github.com/wangdachui111/Dragon-Days-/raw/refs/heads/main/downloads/DragonDays-2.7-Source.zip) · [SHA-256 校验文件](downloads/SHA256SUMS.txt)
+
+日常使用只需下载顶部的 Win64 包。自行编译时，将源码包中的 `Source` 文件夹解压到与 `DragonDays.exe` 同级的目录，退出桌宠后在该目录用 PowerShell 运行 `.\Source\Build.ps1`。
 
 ```text
-acbd7893035ce1d1e91dd34136daa9105a0f3f2d9e000b700b2063dd11c1d84c  DragonDays-2.4-Win64.zip
+5023e1910440a7dd6e83d61d1cf930393d084f30015693362bff8b6b1349b4d2  DragonDays-2.7-Win64.zip
+3e6a0725af1f14a81a658bde0996a9866619a3982f2e4d7c6f84e92f5f2e5d26  DragonDays-2.7-Source.zip
 ```
